@@ -1,12 +1,34 @@
 {
   "recipe": {
-    "title": "Spring-y Swiss Chard Recipes - Love and Lemons",
-    "description": "Happy Sunday – thanks for all of your sweet comments the other day about our book announcement! I’ve been hitting the farmers markets pretty hard lately working on spring recipes – something that always grabs my attention while I’m there is chard. Here are a few of my favorite swiss chard recipes, and also a few from around the web that look SO delicious… a few of these are definitely easter brunch worthy: Swiss Chard Penne Pasta Bake Rainbow Chard & Wheatberries Pickled Chard Stems Pickled Chard Quinoa Bowls Rainbow Chard Soup, from Kitchen Konfidence Garlicky Swiss Chard and Chickpeas, from Foodiecrush Swiss Chard […]",
-    "source": "https://www.loveandlemons.com/spring-y-swiss-chard-recipes/",
-    "dateAdded": "2026-11-30"
+    "slug": "cinnamon-sugar-tortilla-crisps",
+    "title": "Cinnamon Sugar Tortilla Crisps",
+    "description": "Sweet treats in a flash!",
+    "tags": [
+      "sweets"
+    ],
+    "source": "https://www.recipetineats.com/cinnamon-sugar-tortilla-crisps/",
+    "prepTime": "5 min",
+    "cookTime": "5 min",
+    "servings": 48,
+    "ingredients": [
+      "3   tortillas",
+      "2 tbsp butter (, spreadable)",
+      "1/2 tsp cinnamon",
+      "2 tbsp sugar"
+    ],
+    "instructions": [
+      "Preheat oven to 350F/180C.",
+      "Spread butter onto each tortilla, like you are buttering toast. Alternatively, melt the butter and brush onto tortillas.",
+      "Sprinkle generously with cinnamon sugar.",
+      "Stack the tortillas, then cut into strips, or triangles.",
+      "Spread in a single layer on a baking tray (3 tortillas should almost perfectly fit).",
+      "Bake for 5 to 8 minutes until golden and crisp.",
+      "Eat warm or at room temperature."
+    ],
+    "dateAdded": "2026-12-01"
   },
-  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2015/03/IMG_8788.jpg",
-  "sourceSite": "loveandlemons.com",
-  "fetchedAt": "2026-11-30",
+  "imageUrl": "https://www.recipetineats.com/tachyon/2014/06/DSC_0091-680x680-1.jpg",
+  "sourceSite": "recipetineats.com",
+  "fetchedAt": "2026-12-01",
   "added": false
 }
