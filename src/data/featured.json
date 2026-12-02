@@ -1,34 +1,12 @@
 {
   "recipe": {
-    "slug": "cinnamon-sugar-tortilla-crisps",
-    "title": "Cinnamon Sugar Tortilla Crisps",
-    "description": "Sweet treats in a flash!",
-    "tags": [
-      "sweets"
-    ],
-    "source": "https://www.recipetineats.com/cinnamon-sugar-tortilla-crisps/",
-    "prepTime": "5 min",
-    "cookTime": "5 min",
-    "servings": 48,
-    "ingredients": [
-      "3   tortillas",
-      "2 tbsp butter (, spreadable)",
-      "1/2 tsp cinnamon",
-      "2 tbsp sugar"
-    ],
-    "instructions": [
-      "Preheat oven to 350F/180C.",
-      "Spread butter onto each tortilla, like you are buttering toast. Alternatively, melt the butter and brush onto tortillas.",
-      "Sprinkle generously with cinnamon sugar.",
-      "Stack the tortillas, then cut into strips, or triangles.",
-      "Spread in a single layer on a baking tray (3 tortillas should almost perfectly fit).",
-      "Bake for 5 to 8 minutes until golden and crisp.",
-      "Eat warm or at room temperature."
-    ],
-    "dateAdded": "2026-12-01"
+    "title": "The number of hours I spent blogging this week",
+    "description": "People often ask me how much time I put into blogging each week, and honestly, I can't give them a good answer. Sometimes I feel like I am working on this",
+    "source": "https://pinchofyum.com/how-many-hours-i-blogged-this-week",
+    "dateAdded": "2026-12-02"
   },
-  "imageUrl": "https://www.recipetineats.com/tachyon/2014/06/DSC_0091-680x680-1.jpg",
-  "sourceSite": "recipetineats.com",
-  "fetchedAt": "2026-12-01",
+  "imageUrl": "https://pinchofyum.com/tachyon/2013/07/cabin-blog-2.jpg",
+  "sourceSite": "pinchofyum.com",
+  "fetchedAt": "2026-12-02",
   "added": false
 }
