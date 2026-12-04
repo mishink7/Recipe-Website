@@ -1,39 +1,41 @@
 {
   "recipe": {
-    "slug": "air-fryer-french-fries",
-    "title": "Air Fryer French Fries",
-    "description": "These air fryer French fries are super crispy and delicious! Enjoy them plain, or dress them up with fresh herbs, spices, or your favorite dipping sauce.",
+    "slug": "beef-cheek-ragu-pasta",
+    "title": "Beef Cheek Ragu Pasta",
+    "description": "Made with leftover Slow Cooked Beef Cheeks in Red Wine, this pasta part of a series where leftovers are transformed into 2 sensational meals. Using leftover beef cheeks, this luscious pasta is on the table in 15 minutes.",
     "tags": [
-      "air fryer french fries",
-      "air fryer fries",
-      "french fries air fryer",
-      "french fries in air fryer",
-      "homemade french fries in air fryer",
-      "appetizer",
-      "side dish"
+      "pasta"
     ],
-    "source": "https://www.loveandlemons.com/air-fryer-french-fries/",
+    "source": "https://www.recipetineats.com/beef-cheek-ragu-pasta-cook-eat-thrice/",
     "prepTime": "5 min",
-    "cookTime": "30 min",
+    "cookTime": "10 min",
     "servings": 4,
     "ingredients": [
-      "2  russet potatoes (sliced into 1/4-inch sticks)",
-      "Extra-virgin olive oil (for drizzling)",
-      "Sea salt",
-      "Fresh herbs",
-      "Ketchup"
+      "350 g / 12 oz   dried spaghetti",
+      "2 cups leftover beef from Slow Cooked Beef Cheeks in Red Wine (, shredded)",
+      "1 cup Sauce of Slow Cooked Beef Cheeks in Red Wine",
+      "1  onion ((brown, white or yellow), diced)",
+      "2  garlic cloves (, minced)",
+      "2 tbsp olive oil",
+      "2 cups crushed tomato ((canned))",
+      "3 tbsp tomato paste",
+      "1/2 cup water",
+      "1 to 2 tsp salt ((adjust to taste))",
+      "Black pepper",
+      "Freshly grated parmesan cheese",
+      "Parsley (, finely chopped)"
     ],
     "instructions": [
-      "Preheat the air fryer to 380°F.",
-      "Drizzle the potatoes with olive oil, sprinkle with salt, and toss to coat.",
-      "Place the potatoes in the air fryer basket in a single layer so that the potatoes are not touching each other. You will have to work in batches. Air fry for 12 to 15 minutes*, flipping halfway, or until crispy. If your fries are not crispy, air fry them a little longer.",
-      "Once all batches are finished, toss them all back into the air fryer (no need to place in a single layer this time) for 1 to 2 minutes to warm and re-crisp any that got cold from the first few batches.",
-      "Serve with desired seasonings and dips."
+      "Bring a large pot of salted water to boil. Add pasta and cook for 6 minutes or until just before al dente (i.e. slightly undercooked, very firm to touch). The pasta will be cooked more in the pasta sauce.",
+      "Meanwhile, heat olive oil in large pan over medium high heat. Add onion and garlic and sauté for 3 minutes.",
+      "Add remaining ingredients. Bring to rapid simmer, stirring occasionally. Adjust seasoning with salt and pepper. If the sauce seems too thick, add a splash of the pasta cooking water.",
+      "Use tongs and transfer the pasta straight from the pot of boiling water into the pan with the ragu sauce. Add 1/2 cup of pasta cooking water and gently toss the pasta in the sauce for 1 to 2 minutes. The pasta is ready when the spaghetti is al dente (cooked but slightly firm to touch) and the sauce has thickened and is tossed through the pasta.",
+      "Serve immediately, sprinkled with freshly grated parmesan cheese and parsley if desired."
     ],
-    "dateAdded": "2026-12-03"
+    "dateAdded": "2026-12-04"
   },
-  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/2020/05/air-fryer-french-fries-500x500.jpg",
-  "sourceSite": "loveandlemons.com",
-  "fetchedAt": "2026-12-03",
+  "imageUrl": "https://www.recipetineats.com/tachyon/2014/08/Beef-Cheeks-Pasta-2-1.jpg",
+  "sourceSite": "recipetineats.com",
+  "fetchedAt": "2026-12-04",
   "added": false
 }
