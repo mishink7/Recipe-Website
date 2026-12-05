@@ -1,41 +1,32 @@
 {
   "recipe": {
-    "slug": "beef-cheek-ragu-pasta",
-    "title": "Beef Cheek Ragu Pasta",
-    "description": "Made with leftover Slow Cooked Beef Cheeks in Red Wine, this pasta part of a series where leftovers are transformed into 2 sensational meals. Using leftover beef cheeks, this luscious pasta is on the table in 15 minutes.",
+    "slug": "nutella-and-peanut-butter-clusters",
+    "title": "Nutella and Peanut Butter Clusters",
+    "description": "These Nutella Peanut Butter Clusters are quick and easy little cookies made with cereal, nutella, and peanut butter. 10 minutes and you're done!",
     "tags": [
-      "pasta"
+      "peanut butter clusters",
+      "nutella clusters",
+      "clusters",
+      "snack"
     ],
-    "source": "https://www.recipetineats.com/beef-cheek-ragu-pasta-cook-eat-thrice/",
-    "prepTime": "5 min",
+    "source": "https://pinchofyum.com/nutella-and-peanut-butter-clusters",
+    "prepTime": "10 min",
     "cookTime": "10 min",
-    "servings": 4,
+    "servings": 12,
     "ingredients": [
-      "350 g / 12 oz   dried spaghetti",
-      "2 cups leftover beef from Slow Cooked Beef Cheeks in Red Wine (, shredded)",
-      "1 cup Sauce of Slow Cooked Beef Cheeks in Red Wine",
-      "1  onion ((brown, white or yellow), diced)",
-      "2  garlic cloves (, minced)",
-      "2 tbsp olive oil",
-      "2 cups crushed tomato ((canned))",
-      "3 tbsp tomato paste",
-      "1/2 cup water",
-      "1 to 2 tsp salt ((adjust to taste))",
-      "Black pepper",
-      "Freshly grated parmesan cheese",
-      "Parsley (, finely chopped)"
+      "½ cup peanut butter (the sugary stuff works best)",
+      "½ cup Nutella",
+      "2 cups flake cereal of your choice (I like using Kashi 7 Whole Grain Flakes)",
+      "Fluer de sel"
     ],
     "instructions": [
-      "Bring a large pot of salted water to boil. Add pasta and cook for 6 minutes or until just before al dente (i.e. slightly undercooked, very firm to touch). The pasta will be cooked more in the pasta sauce.",
-      "Meanwhile, heat olive oil in large pan over medium high heat. Add onion and garlic and sauté for 3 minutes.",
-      "Add remaining ingredients. Bring to rapid simmer, stirring occasionally. Adjust seasoning with salt and pepper. If the sauce seems too thick, add a splash of the pasta cooking water.",
-      "Use tongs and transfer the pasta straight from the pot of boiling water into the pan with the ragu sauce. Add 1/2 cup of pasta cooking water and gently toss the pasta in the sauce for 1 to 2 minutes. The pasta is ready when the spaghetti is al dente (cooked but slightly firm to touch) and the sauce has thickened and is tossed through the pasta.",
-      "Serve immediately, sprinkled with freshly grated parmesan cheese and parsley if desired."
+      "Take a medium-sized sauce pan and fill it with a couple inches of water. Put on the stovetop over medium heat. Spoon the peanut butter and Nutella into a bowl that, when placed over the sauce pan, will create a double boiler (or if you have a double boiler, which I obviously don’t, use that!). As the bowl heats, stir the ingredients together until they are warm and melty. Once the peanut butter and Nutella are fully combined, take the bowl off the heat and add the flakes. Gently stir, fully coating the flakes with the peanut butter and Nutella mixture.",
+      "Place tin foil or wax paper over a cookie sheet. Using your hands, take a handful of the mixture out of the bowl and place it on the cookie sheet, creating clusters equal to about ½ cup. Disclaimer: this will be messy! Continue to create clusters. This recipe should make about 12. Once the bowl is empty, be sure to get a few licks in of peanut butter and Nutella mixture before placing it in the sink. Waste not, want not. Sprinkle each cluster with a bit of Fluer de sel. Place the cookie sheet in the refrigerator and cool the clusters for a minimum of 2 hours."
     ],
-    "dateAdded": "2026-12-04"
+    "dateAdded": "2026-12-05"
   },
-  "imageUrl": "https://www.recipetineats.com/tachyon/2014/08/Beef-Cheeks-Pasta-2-1.jpg",
-  "sourceSite": "recipetineats.com",
-  "fetchedAt": "2026-12-04",
+  "imageUrl": "https://pinchofyum.com/tachyon/Nutella-and-Peanut-Butter-Clusters-2.jpg?fit=225%2C150",
+  "sourceSite": "pinchofyum.com",
+  "fetchedAt": "2026-12-05",
   "added": false
 }
