@@ -1,47 +1,45 @@
 {
   "recipe": {
-    "slug": "sweet-potato-hummus-amp-yogurt-flatbread",
-    "title": "Sweet Potato Hummus &amp; Yogurt Flatbread",
-    "description": "A simple Yogurt Flatbread is served alongside a spicy, sweet, and smoky Vegan Sweet Potato Hummus. Perfect for a fall or winter appetizer or snack.",
+    "slug": "chorizo-amp-kale-risotto",
+    "title": "Chorizo &amp; Kale Risotto",
+    "description": "Risotto in a rich Chorizo flavoured tomato broth! I used kale to add greens and a pop of colour, but you can substitute with spinach, or even leave it out!",
     "tags": [
-      "fall",
-      "spring",
-      "winter",
-      "appetizers, snacks, vegetarian"
+      "dinner"
     ],
-    "source": "https://www.loveandlemons.com/yogurt-flatbread-sweet-potato-hummus/",
+    "source": "https://www.recipetineats.com/chorizo-kale-risotto/",
+    "prepTime": "10 min",
+    "cookTime": "25 min",
     "servings": 4,
     "ingredients": [
-      "1/2 cup spelt flour (plus extra for kneading/rolling)",
-      "1/2 cup yogurt",
-      "3/4 teaspoon baking powder",
-      "1/4 teaspoon sea salt",
-      "Extra-virgin olive oil or butter for the pan",
-      "1/2  medium sweet potato (baked until mushy)",
-      "1  can chickpeas (1.5 cups)",
-      "2 tablespoons tahini",
-      "1/2 tablespoon maple syrup",
-      "1  garlic clove",
-      "1/2 teaspoon sea salt (more to taste)",
-      "1 teaspoon paprika (plus more for garnish)",
-      "1/2 teaspoon minced rosemary",
-      "Juice of 1/2 small lemon or 1/4 large lemon",
-      "Fresh black pepper",
-      "Extra-virgin olive oil (for drizzling)",
-      "1/4 teaspoon cayenne (optional)"
+      "3 cups chicken broth/stock (, salt reduced)",
+      "2 tbsp tomato paste",
+      "2 cups tomato passata ((Note 1))",
+      "1/2 tbsp olive oil",
+      "350g (12oz)  chorizo (, some sliced and the remainder finely chopped (Note 7))",
+      "1  onion (, finely chopped (brown, white or yellow))",
+      "2  garlic cloves (, minced)",
+      "1 1/2 cups arborio rice ((risotto rice), uncooked (Note 2))",
+      "1/2 cup white wine ((sub with chicken broth or water))",
+      "5 cups kale leaves (, removed from stalk, torn into bite size pieces (packed) (Note 3))",
+      "2 - 4  + tbsp butter",
+      "Freshly grated parmesan cheese ((optional))"
     ],
     "instructions": [
-      "Make the yogurt flatbreads: Combine the flour, yogurt, baking powder, and salt. Mix together with your hands to form a ball of dough. Add more flour if you need to, just enough so it's not too sticky.",
-      "Knead for about a minute until the dough is smooth. Put in plastic wrap and refrigerate for at least 1 hour or up to a few days.",
-      "Divide into 4 balls and roll them into flat disks with a rolling pin.",
-      "Heat a skillet over medium heat and add the oil or butter. Place the flatbreads in the pan and cook for a minute or two on each side like you would cook a pancake. Flip when you start to see bubbles, and remove when they’re at your desired level of browning or char.",
-      "Serve immediately; they’re best right off the skillet. If you want to make extra for later, I would keep the raw dough balls in the fridge and cook as needed instead of making them all at once and storing them.",
-      "Make the sweet potato hummus: Process the sweet potato, chickpeas, tahini, maple syrup, garlic, salt, paprika, rosemary, lemon juice, pepper, and cayenne, if using, in a food processor until smooth. Taste and adjust seasonings to your liking. Garnish with a drizzle of olive oil and a dusting of paprika. Serve with the yogurt flatbreads."
+      "Whisk together Stock ingredients in a small saucepan over medium low heat. Once heated, turn down to low and keep warm. (Note 4)",
+      "Heat oil in a pot or large skillet over high heat. Add chorizo and cook until golden brown. Remove into a bowl and set aside.",
+      "There should be some red oil in the skillet from the chorizo. If not, add a bit of oil.",
+      "Turn heat down to medium. Cook onion and garlic for 5 minutes until translucent.",
+      "Add rice and stir to coat grains in oil until translucent.",
+      "Add wine, turn up the heat to medium high and simmer, stirring, until most of the wine has evaporated.",
+      "Turn heat down to medium low and add 1 cup of stock. Stir leisurely until mostly absorbed into the rice, then add another cup of stock. Continue 1 cup at a time until the risotto is just cooked - squeeze a grain, it should still be firm but cooked through - about 15 minutes. Make the risotto as saucy (or not) as you want - liquid will absorb in the next step so lean towards saucier than what you want.",
+      "When the risotto is done (Note 5), remove it from the stove.",
+      "Add butter (the more the better!) and stir energetically - this will activate the starch and make it creamy. Stir chorizo in then partially stir kale through the risotto. Plonk the lid on and let it rest for 3 minutes (kale will wilt in this step).",
+      "Adjust salt and pepper to taste. Serve immediately! (Note 6)"
     ],
-    "dateAdded": "2026-12-06"
+    "dateAdded": "2026-12-07"
   },
-  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/2012/03/3_12_flatbread2-500x500.jpg",
-  "sourceSite": "loveandlemons.com",
-  "fetchedAt": "2026-12-06",
+  "imageUrl": "https://www.recipetineats.com/tachyon/2016/04/Chorizo-Risotto_1.jpg",
+  "sourceSite": "recipetineats.com",
+  "fetchedAt": "2026-12-07",
   "added": false
 }
