@@ -1,45 +1,39 @@
 {
   "recipe": {
-    "slug": "chorizo-amp-kale-risotto",
-    "title": "Chorizo &amp; Kale Risotto",
-    "description": "Risotto in a rich Chorizo flavoured tomato broth! I used kale to add greens and a pop of colour, but you can substitute with spinach, or even leave it out!",
+    "slug": "six-ingredient-sausage-potato-pie",
+    "title": "Six Ingredient Sausage Potato Pie",
+    "description": "This Six Ingredient Sausage Potato Pie is a simple way to make a hearty, homemade brunch. Savory and easily adaptable to whatever you hand on hand.",
     "tags": [
-      "dinner"
+      "sausage potato pie",
+      "brunch potato pie",
+      "brunch pie",
+      "breakfast"
     ],
-    "source": "https://www.recipetineats.com/chorizo-kale-risotto/",
+    "source": "https://pinchofyum.com/six-ingredient-sausage-potato-pie",
     "prepTime": "10 min",
-    "cookTime": "25 min",
-    "servings": 4,
+    "cookTime": "35 min",
+    "servings": 6,
     "ingredients": [
-      "3 cups chicken broth/stock (, salt reduced)",
-      "2 tbsp tomato paste",
-      "2 cups tomato passata ((Note 1))",
-      "1/2 tbsp olive oil",
-      "350g (12oz)  chorizo (, some sliced and the remainder finely chopped (Note 7))",
-      "1  onion (, finely chopped (brown, white or yellow))",
-      "2  garlic cloves (, minced)",
-      "1 1/2 cups arborio rice ((risotto rice), uncooked (Note 2))",
-      "1/2 cup white wine ((sub with chicken broth or water))",
-      "5 cups kale leaves (, removed from stalk, torn into bite size pieces (packed) (Note 3))",
-      "2 - 4  + tbsp butter",
-      "Freshly grated parmesan cheese ((optional))"
+      "12 ounces ground sausage",
+      "6-8 eggs",
+      "1/2 cup milk",
+      "1 1/2 teaspoons Herbes de Provence",
+      "salt and pepper to taste",
+      "1 pound raw shredded potatoes (shred your own potatoes or just buy refrigerated uncooked hashbrowns)",
+      "1 cup shredded cheese (I used Gruyère and highly recommend it)",
+      "2 cups shredded kale (you can sub other veggies or just omit it for an equally delicious combo)"
     ],
     "instructions": [
-      "Whisk together Stock ingredients in a small saucepan over medium low heat. Once heated, turn down to low and keep warm. (Note 4)",
-      "Heat oil in a pot or large skillet over high heat. Add chorizo and cook until golden brown. Remove into a bowl and set aside.",
-      "There should be some red oil in the skillet from the chorizo. If not, add a bit of oil.",
-      "Turn heat down to medium. Cook onion and garlic for 5 minutes until translucent.",
-      "Add rice and stir to coat grains in oil until translucent.",
-      "Add wine, turn up the heat to medium high and simmer, stirring, until most of the wine has evaporated.",
-      "Turn heat down to medium low and add 1 cup of stock. Stir leisurely until mostly absorbed into the rice, then add another cup of stock. Continue 1 cup at a time until the risotto is just cooked - squeeze a grain, it should still be firm but cooked through - about 15 minutes. Make the risotto as saucy (or not) as you want - liquid will absorb in the next step so lean towards saucier than what you want.",
-      "When the risotto is done (Note 5), remove it from the stove.",
-      "Add butter (the more the better!) and stir energetically - this will activate the starch and make it creamy. Stir chorizo in then partially stir kale through the risotto. Plonk the lid on and let it rest for 3 minutes (kale will wilt in this step).",
-      "Adjust salt and pepper to taste. Serve immediately! (Note 6)"
+      "Preheat the oven to 350 degrees. Line a pie pan with parchment paper.",
+      "Brown the sausage until completely cooked and crumbled. Remove from heat and let cool slightly.",
+      "Whisk the eggs, milk, herbes de provence, and salt and pepper.",
+      "Add the hash browns, 2/3 cup cheese, kale, and sausage from step one. Mix until combined.",
+      "Transfer to the pie pan and top with remaining cheese. Cover loosely with foil and bake for 30 minutes or until set (bake longer if you&#8217;re using shredded potatoes &#8211; hash browns will bake faster). Remove foil, turn heat to 400 or 450, and bake an additional 10 minutes until golden brown on top. Let stand for 10 minutes to allow excess moisture absorb. Cut into slices and serve."
     ],
-    "dateAdded": "2026-12-07"
+    "dateAdded": "2026-12-08"
   },
-  "imageUrl": "https://www.recipetineats.com/tachyon/2016/04/Chorizo-Risotto_1.jpg",
-  "sourceSite": "recipetineats.com",
-  "fetchedAt": "2026-12-07",
+  "imageUrl": "https://pinchofyum.com/tachyon/sausage-potato-pie-recipe-1.jpg?fit=225%2C225",
+  "sourceSite": "pinchofyum.com",
+  "fetchedAt": "2026-12-08",
   "added": false
 }
