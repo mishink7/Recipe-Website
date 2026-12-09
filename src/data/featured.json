@@ -1,39 +1,51 @@
 {
   "recipe": {
-    "slug": "six-ingredient-sausage-potato-pie",
-    "title": "Six Ingredient Sausage Potato Pie",
-    "description": "This Six Ingredient Sausage Potato Pie is a simple way to make a hearty, homemade brunch. Savory and easily adaptable to whatever you hand on hand.",
+    "slug": "winter-roasted-kale-salad",
+    "title": "Winter Roasted Kale Salad",
+    "description": "Learn how to roast kale in this delicious, healthy Winter Roasted Kale Salad recipe! Crispy tempeh, pine nuts, and dried cranberries make this salad a satisfying meal.",
     "tags": [
-      "sausage potato pie",
-      "brunch potato pie",
-      "brunch pie",
-      "breakfast"
+      "roasted kale salad",
+      "fall",
+      "winter",
+      "appetizers, dinner, gluten free, salads, side dishes, vegetarian"
     ],
-    "source": "https://pinchofyum.com/six-ingredient-sausage-potato-pie",
-    "prepTime": "10 min",
-    "cookTime": "35 min",
-    "servings": 6,
+    "source": "https://www.loveandlemons.com/winter-roasted-kale-salad/",
+    "servings": 2,
     "ingredients": [
-      "12 ounces ground sausage",
-      "6-8 eggs",
-      "1/2 cup milk",
-      "1 1/2 teaspoons Herbes de Provence",
-      "salt and pepper to taste",
-      "1 pound raw shredded potatoes (shred your own potatoes or just buy refrigerated uncooked hashbrowns)",
-      "1 cup shredded cheese (I used Gruyère and highly recommend it)",
-      "2 cups shredded kale (you can sub other veggies or just omit it for an equally delicious combo)"
+      "2 tablespoons extra-virgin olive oil",
+      "2-3 tablespoons lemon juice (plus some zest)",
+      "1 teaspoon honey or agave",
+      "1  garlic clove",
+      "Sea salt and fresh black pepper",
+      "2 tablespoons tahini",
+      "Grated pecorino or parmesan cheese (reserve some for garnish (omit if vegan, or replace with nutritional yeast))",
+      "Water (to thin, as needed)",
+      "a few pinches of red pepper flakes",
+      "1 large bunch kale",
+      "Extra-virgin olive oil (for drizzling)",
+      "2-3  scallions (chopped, white and green parts)",
+      "1/4 cup dried cranberries",
+      "1/2 cup chopped parsley",
+      "1/4 cup toasted pine nuts or other nuts",
+      "1/2  package tempeh (sliced into 1/4″ thick strips)",
+      "Extra-virgin olive oil",
+      "Splash of soy sauce",
+      "Splash of balsamic",
+      "Drizzle of honey"
     ],
     "instructions": [
-      "Preheat the oven to 350 degrees. Line a pie pan with parchment paper.",
-      "Brown the sausage until completely cooked and crumbled. Remove from heat and let cool slightly.",
-      "Whisk the eggs, milk, herbes de provence, and salt and pepper.",
-      "Add the hash browns, 2/3 cup cheese, kale, and sausage from step one. Mix until combined.",
-      "Transfer to the pie pan and top with remaining cheese. Cover loosely with foil and bake for 30 minutes or until set (bake longer if you&#8217;re using shredded potatoes &#8211; hash browns will bake faster). Remove foil, turn heat to 400 or 450, and bake an additional 10 minutes until golden brown on top. Let stand for 10 minutes to allow excess moisture absorb. Cut into slices and serve."
+      "Preheat the oven to 400 degrees.",
+      "Start the dressing: In a small bowl combine the olive oil, lemon juice, zest, honey, and a few pinches salt and pepper. Give your garlic clove a good smash and drop it in. You’re going to fish it out later, after it sits and infuses garlic flavor into the oil (alternatively, just mince it in). Set aside while you work on the other components.",
+      "Drizzle the whole kale leaves with olive oil, salt &amp; pepper. Spread into a single layer on a baking sheet (you might need 2). Bake in the oven for 8-12 minutes or until the edges are crispy and the centers are wilted. Remove from the oven and let cool to room temperature. Stack the leaves and chop them, removing the coarser parts of the stems. Set aside.",
+      "Start the tempeh: Heat oil in a small skillet. When your pan is hot, add the tempeh. Cook on both sides for a few minutes until it starts to brown. Then add a splash of soy sauce and balsamic. Flip around to coat all sides. Add a drizzle of honey and cook a few minutes longer until the sugar and vinegar caramelize a bit on the edges of the tempeh. (This got sticky in my pan, and some of the sugar burned, but that slight char ends up tasting really good). Remove from heat and chop into bite size pieces.",
+      "Finish the dressing: Fish out the garlic clove (it’s ok if some bits stay in, just try to remove the larger pieces of the skin). Whisk in the tahini, cheese or nutritional yeast, water if necessary to thin it, and a few red pepper flakes. Taste and adjust seasonings to your liking.",
+      "Toss the kale leaves with some of the dressing, adding as much or little as you like. Add the scallions, cranberries, parsley, and tempeh pieces and toss again. Plate and garnish with pine nuts &amp; more grated cheese.",
+      "Serve with extra dressing on the side."
     ],
-    "dateAdded": "2026-12-08"
+    "dateAdded": "2026-12-09"
   },
-  "imageUrl": "https://pinchofyum.com/tachyon/sausage-potato-pie-recipe-1.jpg?fit=225%2C225",
-  "sourceSite": "pinchofyum.com",
-  "fetchedAt": "2026-12-08",
+  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/2012/12/IMG_0018-500x500.jpg",
+  "sourceSite": "loveandlemons.com",
+  "fetchedAt": "2026-12-09",
   "added": false
 }
