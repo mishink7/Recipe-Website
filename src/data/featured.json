@@ -1,50 +1,39 @@
 {
   "recipe": {
-    "slug": "creamy-garlic-prawns-shrimp",
-    "title": "Creamy Garlic Prawns (Shrimp)",
-    "description": "Recipe video above. Creamy Garlic Prawns are your favourite garlic prawns … PLUS a creamy garlic sauce! A few simple tricks give a leg-up to the sauce for a result that&#039;s a cut above your basic recipes: deglaze the pan with a little white wine, a splash of chicken stock and sprinkle of parmesan. Because plump, sweet prawns demand the BEST sauce!",
+    "slug": "skinny-fajita-shrimp-pasta",
+    "title": "Skinny Fajita Shrimp Pasta",
+    "description": "Skinny shrimp fajita pasta made with fajita peppers and onions, sauteed shrimp, and penne with a light cream sauce.",
     "tags": [
-      "creamy garlic prawns",
-      "creamy sauce for prawns",
-      "garlic shrimp",
-      "mains",
-      "starters"
+      "shrimp fajita pasta",
+      "skinny shrimp pasta",
+      "shrimp pasta",
+      "dinner"
     ],
-    "source": "https://www.recipetineats.com/creamy-garlic-prawns-shrimp/",
+    "source": "https://pinchofyum.com/skinny-fajita-shrimp-pasta",
     "prepTime": "5 min",
-    "cookTime": "12 min",
+    "cookTime": "20 min",
     "servings": 4,
     "ingredients": [
-      "500g / 1lb  peeled prawns/shrimp (, large/jumbo best (Note 1))",
-      "1  garlic cloves (, finely minced)",
-      "1 tbsp olive oil",
-      "1/2 tsp black pepper",
-      "1/2 tsp salt",
-      "15g / 1 tbsp  unsalted butter",
-      "2  garlic clove (, finely minced)",
-      "15g / 1 tbsp  unsalted butter",
-      "1/4 cup dry white wine ((or more chicken stock) (Note 2))",
-      "1/2 cup chicken or vegetable stock/broth (, low sodium)",
-      "1 cup heavy/thickened cream",
-      "1/2 cup parmesan (, finely grated (grate your own, Note 3))",
-      "2 tbsp parsley (, finely chopped)"
+      "2 cups whole wheat pasta",
+      "9 ounces raw shrimp",
+      "1 tablespoon butter",
+      "2 cloves garlic, minced",
+      "Mexican seasoning (I used about 3/4 tablespoon)",
+      "2 bell peppers, sliced thinly",
+      "1 onion, sliced thinly",
+      "2 ounces light cream cheese",
+      "6 ounces enchilada sauce (almost 3/4 cup)"
     ],
     "instructions": [
-      "Place prawns, garlic, oil and pepper in a bowl. Toss to coat, set aside 20 minutes if time permits (no longer).",
-      "Stir through salt just prior to cooking.",
-      "Melt 15g / 1 tbsp butter in a large skillet over medium high heat. Add half the prawns and cook for 1 minute on each side, then remove.",
-      "Repeat with remaining prawns (you shouldn&#039;t need more butter), then remove. Scrape out excess remaining garlic from pan and add to cooked prawns.",
-      "Add butter into skillet and let it melt. Add garlic and stir for 30 seconds or until light golden.",
-      "Add white wine, turn up heat to high. Bring to simmer while stirring base of the pan to dissolve all the golden bits into the sauce. Cook 1 minute or until it most evaporates and the winey smell is gone.",
-      "Add chicken stock and reduce until mostly gone and just a thin layer remains on base of skillet.",
-      "Add cream, then simmer on medium heat for 2 minutes until reduced and slightly thickened.",
-      "Stir through parmesan, then add the prawns back in. Taste sauce and see if more salt and pepper is needed.",
-      "Serve sprinkled with parsley, over mashed potato or something to soak up that fabulous sauce!"
+      "Cook the pasta according to package instructions. Drain and set aside.",
+      "Place peppers and onions in a heavy duty skillet over medium-high heat. You don&#8217;t want to add too much oil or butter here (I didn&#8217;t add any at all) because you want the roasted, fajita-looking charred outside. Stir every so often, letting them sit long enough to get browned.",
+      "Melt the butter in a large saucepan over high heat. Add garlic and shrimp; season with Mexican seasoning plus salt and pepper to taste. Cook until shrimp are no longer translucent and have a lightly pink/white inside and browned outside, about 4-6 minutes. Add enchilada sauce and stir to remove the yummy browned bits from the bottom of the pan. Add pasta and peppers; stir to combine.",
+      "With the pan over low heat, add the cream cheese and stir until melted. The pasta should be thick and creamy, but you can adjust it by adding more sauce or more cream cheese. Season with additional Mexican seasoning if desired."
     ],
-    "dateAdded": "2026-12-16"
+    "dateAdded": "2026-12-17"
   },
-  "imageUrl": "https://www.recipetineats.com/tachyon/2020/09/Creamy-Garlic-Prawns_8-SQ.jpg",
-  "sourceSite": "recipetineats.com",
-  "fetchedAt": "2026-12-16",
+  "imageUrl": "https://pinchofyum.com/tachyon/fajita-pasta11.jpg?fit=198%2C225",
+  "sourceSite": "pinchofyum.com",
+  "fetchedAt": "2026-12-17",
   "added": false
 }
