@@ -1,39 +1,36 @@
 {
   "recipe": {
-    "slug": "skinny-fajita-shrimp-pasta",
-    "title": "Skinny Fajita Shrimp Pasta",
-    "description": "Skinny shrimp fajita pasta made with fajita peppers and onions, sauteed shrimp, and penne with a light cream sauce.",
+    "slug": "mango-sesame-salsa",
+    "title": "mango sesame salsa",
+    "description": "This wasn't originally going to be a post, but of course that's how so many of these things start out.&hellip;",
     "tags": [
-      "shrimp fajita pasta",
-      "skinny shrimp pasta",
-      "shrimp pasta",
-      "dinner"
+      "summer",
+      "appetizers, dairy free, dinner, gluten free, vegan, vegetarian"
     ],
-    "source": "https://pinchofyum.com/skinny-fajita-shrimp-pasta",
-    "prepTime": "5 min",
-    "cookTime": "20 min",
-    "servings": 4,
+    "source": "https://www.loveandlemons.com/mango-sesame-salsa/",
+    "servings": null,
     "ingredients": [
-      "2 cups whole wheat pasta",
-      "9 ounces raw shrimp",
-      "1 tablespoon butter",
-      "2 cloves garlic, minced",
-      "Mexican seasoning (I used about 3/4 tablespoon)",
-      "2 bell peppers, sliced thinly",
-      "1 onion, sliced thinly",
-      "2 ounces light cream cheese",
-      "6 ounces enchilada sauce (almost 3/4 cup)"
+      "1  medium mango (diced)",
+      "1  small avocado (diced)",
+      "juice of 1 lime",
+      "1-2 teaspoons toasted sesame oil",
+      "1-2 teaspoons tamari or soy sauce",
+      "2  chopped scallions",
+      "toasted sesame seeds",
+      "salt (to taste)",
+      "splash of rice vinegar (yuzu, or ponzu)",
+      "a bit of sambal chile-garlic sauce or sriracha",
+      "a bit of freshly grated ginger",
+      "chopped mint"
     ],
     "instructions": [
-      "Cook the pasta according to package instructions. Drain and set aside.",
-      "Place peppers and onions in a heavy duty skillet over medium-high heat. You don&#8217;t want to add too much oil or butter here (I didn&#8217;t add any at all) because you want the roasted, fajita-looking charred outside. Stir every so often, letting them sit long enough to get browned.",
-      "Melt the butter in a large saucepan over high heat. Add garlic and shrimp; season with Mexican seasoning plus salt and pepper to taste. Cook until shrimp are no longer translucent and have a lightly pink/white inside and browned outside, about 4-6 minutes. Add enchilada sauce and stir to remove the yummy browned bits from the bottom of the pan. Add pasta and peppers; stir to combine.",
-      "With the pan over low heat, add the cream cheese and stir until melted. The pasta should be thick and creamy, but you can adjust it by adding more sauce or more cream cheese. Season with additional Mexican seasoning if desired."
+      "mix everything together, taste &amp; adjust seasonings.",
+      "Let it chill for a bit (if you want), and serve however you like - on fish, meat, tacos, tostadas (pictured), with chips, or in a salad, etc."
     ],
-    "dateAdded": "2026-12-17"
+    "dateAdded": "2026-12-18"
   },
-  "imageUrl": "https://pinchofyum.com/tachyon/fajita-pasta11.jpg?fit=198%2C225",
-  "sourceSite": "pinchofyum.com",
-  "fetchedAt": "2026-12-17",
+  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/2013/08/mangosesame-500x500.jpg",
+  "sourceSite": "loveandlemons.com",
+  "fetchedAt": "2026-12-18",
   "added": false
 }
