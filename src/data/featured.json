@@ -1,36 +1,39 @@
 {
   "recipe": {
-    "slug": "mango-sesame-salsa",
-    "title": "mango sesame salsa",
-    "description": "This wasn't originally going to be a post, but of course that's how so many of these things start out.&hellip;",
+    "slug": "sunday-sunshine-baked-eggs-in-mushrooms",
+    "title": "Sunday Sunshine Baked Eggs in Mushrooms",
+    "description": "Something different for breakfast that takes minutes to prepare! Note: the recipe assumes the pasta sauce and cheese have salt in them. If not, just sprinkle a pinch of salt over the pasta sauce before cracking the egg in.",
     "tags": [
-      "summer",
-      "appetizers, dairy free, dinner, gluten free, vegan, vegetarian"
+      "breakfast",
+      "brunch"
     ],
-    "source": "https://www.loveandlemons.com/mango-sesame-salsa/",
-    "servings": null,
+    "source": "https://www.recipetineats.com/sunday-sunshine-eggs-in-mushroom/",
+    "prepTime": "5 min",
+    "cookTime": "15 min",
+    "servings": 2,
     "ingredients": [
-      "1  medium mango (diced)",
-      "1  small avocado (diced)",
-      "juice of 1 lime",
-      "1-2 teaspoons toasted sesame oil",
-      "1-2 teaspoons tamari or soy sauce",
-      "2  chopped scallions",
-      "toasted sesame seeds",
-      "salt (to taste)",
-      "splash of rice vinegar (yuzu, or ponzu)",
-      "a bit of sambal chile-garlic sauce or sriracha",
-      "a bit of freshly grated ginger",
-      "chopped mint"
+      "2  large mushrooms ((flat, Portobello) (note 1))",
+      "2  eggs",
+      "3 tbsp pasta sauce ((or pizza sauce or other sauce of preference) (note 2))",
+      "4 tbsp cream ((1/4 cup))",
+      "4 tbsp grated cheese OR 2 slices of cheese ((any cheese that's good for melting. I used sliced tasty cheese))",
+      "Fresh parsley (, finely chopped (optional - for serving))"
     ],
     "instructions": [
-      "mix everything together, taste &amp; adjust seasonings.",
-      "Let it chill for a bit (if you want), and serve however you like - on fish, meat, tacos, tostadas (pictured), with chips, or in a salad, etc."
+      "Preheat oven to 180C/350F.",
+      "Remove stalk from mushroom. Optional - scrape gills out with a teaspoon (the brown part). I usually only do this if the mushroom is on the small side and I need to make more room for the egg to fit.",
+      "Divide the pasta sauce between the mushrooms and spread.",
+      "Crack an egg into each mushroom.",
+      "Pour cream over the eggs, drizzling to try to cover the whole surface.",
+      "Place mushrooms in the oven for 10 minutes.",
+      "Remove from oven and sprinkle over the cheese, then return to oven.",
+      "Bake for a further 5 minutes or until the egg whites are just set and (hopefully) the yolks are still runny (see note 3 for cooking time guidance). Remember that the eggs will continue to cook after you take them out of the oven.",
+      "Garnish with parsley, if using, then serve immediately."
     ],
-    "dateAdded": "2026-12-18"
+    "dateAdded": "2026-12-19"
   },
-  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/2013/08/mangosesame-500x500.jpg",
-  "sourceSite": "loveandlemons.com",
-  "fetchedAt": "2026-12-18",
+  "imageUrl": "https://www.recipetineats.com/tachyon/2014/10/Baked-Eggs-in-Mushroom-1.jpg",
+  "sourceSite": "recipetineats.com",
+  "fetchedAt": "2026-12-19",
   "added": false
 }
