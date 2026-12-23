@@ -1,46 +1,41 @@
 {
   "recipe": {
-    "slug": "hasselback-baked-french-toast",
-    "title": "Hasselback Baked French Toast",
-    "description": "A french toast bake unlike any other! Using baguettes (french stick bread) soaked in an egg mixture, this comes out golden and crusty on the outside and custardy on the inside. When you serve it, it fans out like hasselback potatoes which make perfect crevices to pour maple syrup into!",
+    "slug": "5-ingredient-spicy-pork",
+    "title": "5 Ingredient Spicy Pork",
+    "description": "5 Ingredient Spicy Pork! A fancy-feeling dinner recipe that actually comes together in snap. Serve it in bowls, stir-fry it with some veggies, or add it to burritos!",
     "tags": [
-      "breakfast",
-      "brunch"
+      "spicy pork",
+      "easy pork recipe",
+      "pork recipe",
+      "dinner"
     ],
-    "source": "https://www.recipetineats.com/hasselback-baked-french-toast/",
-    "prepTime": "10 min",
-    "cookTime": "25 min",
+    "source": "https://pinchofyum.com/5-ingredient-spicy-pork",
+    "prepTime": "25 min",
+    "cookTime": "10 min",
     "servings": 4,
     "ingredients": [
-      "1 baguette / french stick (, 60 cm / 2 feet long (Note 1))",
-      "5 eggs",
-      "1 1/3 cup milk ((preferably whole fat but low fat works just fine))",
-      "1/4 tsp salt",
-      "1/4 cup butter",
-      "2 tbsp brown sugar",
-      "2 tbsp maple syrup",
-      "1/2 tsp cinnamon powder",
-      "1/2 tsp vanilla extract or essence ((optional))",
-      "Icing sugar ((confectionary sugar))",
-      "Maple syrup"
+      "2 tablespoons hot chili paste (I like sambal oelek, but sriracha can also work)",
+      "2 tablespoons soy sauce",
+      "2 tablespoons brown sugar",
+      "1-inch piece of ginger, peeled and finely grated",
+      "1 garlic clove, finely grated",
+      "1 1/2 pounds pork tenderloin, very thinly sliced (see notes)",
+      "2 tablespoons vegetable oil",
+      "1 1/2 cups rice, uncooked",
+      "2 carrots, sliced into coins",
+      "3 cups spinach, cooked down",
+      "2 tablespoons green onions, sliced"
     ],
     "instructions": [
-      "Cut the french stick loaf into 3 equal pieces.",
-      "Cut slices into each piece around 1.5cm / 0.5\" thick almost through to the base (like hasselback potatoes / classic garlic bread).",
-      "Place the Egg Mixture into a bowl and whisk to combine.",
-      "Place the Egg Mixture and bread into a ziplock bag or plastic bag. Remove as much air as you can and seal. Set aside for at least 1 hour (or overnight), turning once or twice, or until most of the Egg Mixture has been soaked up by the bread. (Note 1)",
-      "Preheat oven to 180C/350F.",
-      "Place the bread into a baking dish (22 x 22 cm / 8 x 8\"), cut side up.",
-      "Place in the oven and bake for 20 minutes.",
-      "Place the Butter Mixture into a small saucepan over medium heat. Heat until melted and combined, stirring occasionally. You could do this in the microwave too - around 2 x 30 second bursts, stirring in between.",
-      "Remove the french toast from the oven. Pour the butter mixture over the french toast and return to oven. Bake for a further 5 to 10 minutes or until golden and crispy on top.",
-      "Remove from oven and let it rest for 5 minutes.",
-      "Sift over icing sugar (confectioners sugar) and serve with maple syrup."
+      "Shake all the sauce ingredients in a jar. Pour the sauce over the pork and allow it to rest for 20 minutes &#8211; 1 hour.",
+      "Heat a good searing skillet (such as cast iron) *affiliate link over high heat. Add just a little bit of vegetable oil.",
+      "When the oil is hot and shiny, add the pork in a single layer (you may need to do this in batches). Cook, undisturbed, for 1-2 minutes until you are getting that nice caramelized look. Flip and repeat to finish.",
+      "That&#8217;s it! Serve with rice and veggies (details in notes section) and enjoy your flavortown masterpiece."
     ],
-    "dateAdded": "2026-12-22"
+    "dateAdded": "2026-12-23"
   },
-  "imageUrl": "https://www.recipetineats.com/tachyon/2014/12/Hasselback-French-Toast-2.jpg",
-  "sourceSite": "recipetineats.com",
-  "fetchedAt": "2026-12-22",
+  "imageUrl": "https://pinchofyum.com/tachyon/5-Ingredient-Spicy-Pork-Square.jpg?fit=225%2C225",
+  "sourceSite": "pinchofyum.com",
+  "fetchedAt": "2026-12-23",
   "added": false
 }
