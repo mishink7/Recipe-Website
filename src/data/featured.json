@@ -1,41 +1,12 @@
 {
   "recipe": {
-    "slug": "5-ingredient-spicy-pork",
-    "title": "5 Ingredient Spicy Pork",
-    "description": "5 Ingredient Spicy Pork! A fancy-feeling dinner recipe that actually comes together in snap. Serve it in bowls, stir-fry it with some veggies, or add it to burritos!",
-    "tags": [
-      "spicy pork",
-      "easy pork recipe",
-      "pork recipe",
-      "dinner"
-    ],
-    "source": "https://pinchofyum.com/5-ingredient-spicy-pork",
-    "prepTime": "25 min",
-    "cookTime": "10 min",
-    "servings": 4,
-    "ingredients": [
-      "2 tablespoons hot chili paste (I like sambal oelek, but sriracha can also work)",
-      "2 tablespoons soy sauce",
-      "2 tablespoons brown sugar",
-      "1-inch piece of ginger, peeled and finely grated",
-      "1 garlic clove, finely grated",
-      "1 1/2 pounds pork tenderloin, very thinly sliced (see notes)",
-      "2 tablespoons vegetable oil",
-      "1 1/2 cups rice, uncooked",
-      "2 carrots, sliced into coins",
-      "3 cups spinach, cooked down",
-      "2 tablespoons green onions, sliced"
-    ],
-    "instructions": [
-      "Shake all the sauce ingredients in a jar. Pour the sauce over the pork and allow it to rest for 20 minutes &#8211; 1 hour.",
-      "Heat a good searing skillet (such as cast iron) *affiliate link over high heat. Add just a little bit of vegetable oil.",
-      "When the oil is hot and shiny, add the pork in a single layer (you may need to do this in batches). Cook, undisturbed, for 1-2 minutes until you are getting that nice caramelized look. Flip and repeat to finish.",
-      "That&#8217;s it! Serve with rice and veggies (details in notes section) and enjoy your flavortown masterpiece."
-    ],
-    "dateAdded": "2026-12-23"
+    "title": "A Japanese Breakfast - Love and Lemons",
+    "description": "Japanese Breakfast at the Claska Hotel in Tokyo. Miso soup, rice, pickles, and miso broiled fish - SO delicious.",
+    "source": "https://www.loveandlemons.com/japanese-breakfast/",
+    "dateAdded": "2026-12-24"
   },
-  "imageUrl": "https://pinchofyum.com/tachyon/5-Ingredient-Spicy-Pork-Square.jpg?fit=225%2C225",
-  "sourceSite": "pinchofyum.com",
-  "fetchedAt": "2026-12-23",
+  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2013/09/IMG_3052-lowres.jpg",
+  "sourceSite": "loveandlemons.com",
+  "fetchedAt": "2026-12-24",
   "added": false
 }
