@@ -1,44 +1,12 @@
 {
   "recipe": {
-    "slug": "caramel-rolls-with-apples-and-walnuts",
-    "title": "Caramel Rolls with Apples and Walnuts",
-    "description": "These homemade caramel rolls are soft and fluffy and loaded with sweet, sticky apples and walnuts. So perfect for a Saturday breakfast!",
-    "tags": [
-      "caramel rolls",
-      "apple caramel rolls",
-      "walnut caramel rolls",
-      "breakfast"
-    ],
-    "source": "https://pinchofyum.com/caramel-rolls-with-apples-and-walnuts",
-    "prepTime": "2 hr",
-    "cookTime": "20 min",
-    "servings": 15,
-    "ingredients": [
-      "3 1/4 cups all-purpose flour (more or less depending on dough consistency)",
-      "1/4 cup sugar",
-      "2 1/4 teaspoons dry active yeast",
-      "1 teaspoon salt",
-      "1 cup milk, lukewarm",
-      "1 egg, room temperature",
-      "1/4 cup butter, room temperature",
-      "3 apples, peeled, cored, and finely diced",
-      "1/4 cup butter",
-      "1 cup packed brown sugar",
-      "1 teaspoon cinnamon",
-      "1/2 teaspoon vanilla",
-      "1/2 cup chopped walnuts (optional)"
-    ],
-    "instructions": [
-      "In a large bowl, mix 2 cups of the flour, sugar, yeast, and salt. Add the lukewarm milk, egg, and butter. Mix with a bread mixing attachment until moist ingredients are incorporated and mixture is beginning to clump together. Scrape down the sides and add the remaining flour, 1/2 cup at a time, mixing again until dough is sticking together. Use your hands to knead the dough together &#8211; it should be workable and have some elasticity.",
-      "Place the dough in a large buttered or greased bowl and cover it with plastic wrap. Let rest in a warm spot for one hour. When dough has rested for one hour and risen to about double it&#8217;s original size, punch it down and fold the corners back into the middle, making it a compact ball once again. Cover again, with corner side down, and let rest for 30 minutes.",
-      "While dough is rising, saute the apples, butter, sugar, cinnamon, and vanilla together in a saucepan over low heat. Let the mixture gently simmer together for about 10-15 minutes, until apples are tender and mixture has thickened slightly. Add chopped walnuts and set aside.",
-      "Roll the dough into a 9&#215;15 rectangle. Pour 1/3 of the apple mixture onto the dough and spread it evenly. Starting at the wide end, roll up the dough with the apple mixture inside. When the dough has been rolled up, use a large knife to cut the dough into 12-15 spiraled rolls and place each of them in a large buttered ovenproof skillet. Leave some room between each roll for the dough to rise.",
-      "Preheat oven to 350 degrees. Cover the rolls and let rise again for 30 minutes. When risen, pour 1/3 of apple mixture over the top. Bake for 15-25 minutes, or until lightly browned and baked through. Pour remaining 1/3 of sauce over the hot rolls before serving."
-    ],
-    "dateAdded": "2026-12-26"
+    "title": "Barcelona, a surprise trip - Love and Lemons",
+    "description": "Travel photos from our trip to Barcelona.",
+    "source": "https://www.loveandlemons.com/barcelona-surprise-trip/",
+    "dateAdded": "2026-12-27"
   },
-  "imageUrl": "https://pinchofyum.com/tachyon/2012/10/caramel_rolls5.jpg?fit=161%2C225",
-  "sourceSite": "pinchofyum.com",
-  "fetchedAt": "2026-12-26",
+  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2012/09/barcelona_loveandlemons.jpg",
+  "sourceSite": "loveandlemons.com",
+  "fetchedAt": "2026-12-27",
   "added": false
 }
