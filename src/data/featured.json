@@ -1,37 +1,35 @@
 {
   "recipe": {
-    "slug": "spicy-parmesan-party-popcorn",
-    "title": "Spicy Parmesan Party Popcorn",
-    "description": "Great party food because it's so fast and cheap to make, and so addictive but your guests won't get too full! The key tip with this is to prepare it all in advance then assemble just before serving, otherwise the oil spray and moisture in the parmesan gets absorbed into the popcorn so it loses its crunchiness.",
+    "slug": "modern-scotcheroos",
+    "title": "Modern Scotcheroos",
+    "description": "The classic chocolate covered peanut butter rice krispie bars, but with minimal refined sugar thanks to a few modern swaps. It's a peanut butter meets chocolate situation, so obviously, your people will love you.",
     "tags": [
-      "party food"
+      "scotcheroos",
+      "special k bars",
+      "healthy special k bars",
+      "healthy scotcheroos",
+      "dessert"
     ],
-    "source": "https://www.recipetineats.com/spicy-parmesan-party-popcorn/",
+    "source": "https://pinchofyum.com/modern-scotcheroos",
     "prepTime": "10 min",
-    "cookTime": "5 min",
+    "cookTime": "10 min",
     "servings": 16,
     "ingredients": [
-      "¼ cup vegetable oil ((not required if air popping with a popcorn maker))",
-      "½ cup popping corn",
-      "Olive oil spray",
-      "1/2 to 2/3 cups freshly grated parmesan cheese ((finely grated) (Note 1))",
-      "3/4 tsp fine salt ((Not flakes because it won't stick. Table salt is fine))",
-      "1 tsp cayenne pepper ((or chilli) (adjust to your taste))",
-      "1/2 tsp paprika ((optional - this is for a bit of extra colour))"
+      "1 cup brown rice syrup &lt;- order on Amazon because you&#8217;re a queen and Amazon is life",
+      "1 cup peanut butter",
+      "1/4 cup real maple syrup",
+      "6 cups brown rice krispies",
+      "1 24-ounce bag of dark chocolate chips",
+      "a generous pinch of flaked sea salt &lt;- again, may I suggest Amazon"
     ],
     "instructions": [
-      "Pop the popcorn in a popcorn maker or on the stove (see steps 2 and 3).",
-      "Make popcorn on the stove: Heat oil in a large pot over medium heat. Add a few pieces of popcorn - if the corn slowly spins in the oil then the oil is hot enough.",
-      "Add remaining popcorn and cover with a lid. Once the popcorn starts popping, shake the pot gently every now and then.",
-      "Remove from heat when the popping stops (when you can count to 3 between pops) and transfer to a large bowl.",
-      "Combine the salt, cayenne pepper and paprika in a small bowl and mix to combine (\"Spice Mix.",
-      "Get a large serving bowl and place 1/3 of the popcorn in it. Spray generously with olive oil then sprinkle over 1/3 of the parmesan and 1/3 of the Spice Mix.Repeat twice more. Do not toss. The flavourings will naturally toss through as people start to dig in.",
-      "Serve immediately."
+      "Melt brown rice syrup, peanut butter, and maple syrup in a large pot until a smooth mixture forms. Add a pinch of sea salt and stir in the brown rice krispies. Remove from heat and press into a 9&#215;13 pan.",
+      "Melt chocolate chips gently and slowly (preferably in a double boiler, or, in my case, a random stainless steel bowl fitted inside a pot of simmering water, but microwave or regular saucepan works, too). Pour chocolate over the rice krispie mixture and sprinkle again &#8211; !! &#8211; with sea salt because you don&#8217;t want to hate your life. Rest at room temperature until chocolate is set and watch them disappear."
     ],
-    "dateAdded": "2026-12-28"
+    "dateAdded": "2026-12-29"
   },
-  "imageUrl": "https://www.recipetineats.com/tachyon/2015/02/Spicy-Parmesan-Popcorn-FINAL.jpg",
-  "sourceSite": "recipetineats.com",
-  "fetchedAt": "2026-12-28",
+  "imageUrl": "https://pinchofyum.com/tachyon/Modern-Scotcheroos-Recipe.jpg?fit=225%2C126",
+  "sourceSite": "pinchofyum.com",
+  "fetchedAt": "2026-12-29",
   "added": false
 }
