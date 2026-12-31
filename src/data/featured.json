@@ -1,35 +1,44 @@
 {
   "recipe": {
-    "slug": "modern-scotcheroos",
-    "title": "Modern Scotcheroos",
-    "description": "The classic chocolate covered peanut butter rice krispie bars, but with minimal refined sugar thanks to a few modern swaps. It's a peanut butter meets chocolate situation, so obviously, your people will love you.",
+    "slug": "packet-ramen-makeover",
+    "title": "Packet Ramen Makeover",
+    "description": "Transform packet ramen by topping it with stir fried vegetables in a glossy sauce! You can use whatever vegetables you want for this, just make sure you put them in the wok in order of length of time to cook, starting with the longest. Make it even healthier by using low sodium packet ramen. If you can manage the stir fry while you boil the noodles, you'll get this on the table in 10 minutes!",
     "tags": [
-      "scotcheroos",
-      "special k bars",
-      "healthy special k bars",
-      "healthy scotcheroos",
-      "dessert"
+      "noodles"
     ],
-    "source": "https://pinchofyum.com/modern-scotcheroos",
-    "prepTime": "10 min",
+    "source": "https://www.recipetineats.com/packet-ramen-makeover/",
+    "prepTime": "5 min",
     "cookTime": "10 min",
-    "servings": 16,
+    "servings": 1,
     "ingredients": [
-      "1 cup brown rice syrup &lt;- order on Amazon because you&#8217;re a queen and Amazon is life",
-      "1 cup peanut butter",
-      "1/4 cup real maple syrup",
-      "6 cups brown rice krispies",
-      "1 24-ounce bag of dark chocolate chips",
-      "a generous pinch of flaked sea salt &lt;- again, may I suggest Amazon"
+      "1 packet instant ramen ((Note 1))",
+      "1 cup Chinese cabbage ((loosely packed), chopped into 2.5cm/1\" pieces)",
+      "1/2 carrot (, sliced on the diagonal)",
+      "3 mushrooms (, sliced (I used shiitake))",
+      "1/4 cup bean sprouts",
+      "1/2 shallot/scallion (, finely sliced (for garnish))",
+      "1 garlic clove (, minced)",
+      "1/2 tbsp peanut oil",
+      "1/2 tsp corn flour / cornstarch",
+      "1 1/2 tsp soy sauce",
+      "1 1/2 tsp chinese cooking wine ((Note 3))",
+      "1/2 tsp sugar",
+      "Dash of sesame oil ((optional))",
+      "3 tbsp water"
     ],
     "instructions": [
-      "Melt brown rice syrup, peanut butter, and maple syrup in a large pot until a smooth mixture forms. Add a pinch of sea salt and stir in the brown rice krispies. Remove from heat and press into a 9&#215;13 pan.",
-      "Melt chocolate chips gently and slowly (preferably in a double boiler, or, in my case, a random stainless steel bowl fitted inside a pot of simmering water, but microwave or regular saucepan works, too). Pour chocolate over the rice krispie mixture and sprinkle again &#8211; !! &#8211; with sea salt because you don&#8217;t want to hate your life. Rest at room temperature until chocolate is set and watch them disappear."
+      "Combine the sauce ingredients in a small bowl and mix well until there are no cornflour lumps.",
+      "Bring water to boil and cook ramen per packet instructions, using the soup stock packet that comes with the ramen. (See Notes)",
+      "Heat oil in wok (or fry pan) over high heat. Add garlic and stir fry for 20 seconds until fragrant - be careful not to burn it.",
+      "Add carrots and mushrooms and stir fry for 30 seconds, then Chinese cabbage and stir fry for another 30 seconds.",
+      "Add sauce and cook for 30 seconds until it becomes thick and glossy.",
+      "Remove from heat, immediately add the bean sprouts and give a quick stir to coat the bean sprouts in the sauce and use the residual heat to slightly cook the bean sprouts.",
+      "Place noodles and soup in bowl, top with vegetables and garnish with shallots. Serve immediately."
     ],
-    "dateAdded": "2026-12-29"
+    "dateAdded": "2026-12-31"
   },
-  "imageUrl": "https://pinchofyum.com/tachyon/Modern-Scotcheroos-Recipe.jpg?fit=225%2C126",
-  "sourceSite": "pinchofyum.com",
-  "fetchedAt": "2026-12-29",
+  "imageUrl": "https://www.recipetineats.com/tachyon/2014/07/Ramen-Makeover-1-1.jpg",
+  "sourceSite": "recipetineats.com",
+  "fetchedAt": "2026-12-31",
   "added": false
 }
