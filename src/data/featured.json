@@ -1,50 +1,44 @@
 {
   "recipe": {
-    "slug": "farro-salad-with-grilled-asparagus",
-    "title": "Farro Salad with Grilled Asparagus",
-    "description": "This bright grilled asparagus salad is the perfect side for a spring cookout. Prep the other ingredients ahead of time, toss the asparagus on the grill, and you'll have a beautiful salad in no time.",
+    "slug": "slow-cooker-marinara-sauce",
+    "title": "Slow Cooker Marinara Sauce",
+    "description": "A good marinara sauce is an essential for everyone. I love this one because you just dump the ingredients into a slow cooker then leave it to work it's magic. The slow cooking caramelises the sugar in the tomato and creates a depth of flavour you will never get from store bought pasta sauce.",
     "tags": [
-      "grilled asparagus",
-      "spring",
-      "summer",
-      "salad",
-      "side dish"
+      "pasta",
+      "sauce"
     ],
-    "source": "https://www.loveandlemons.com/farro-salad-grilled-asparagus/",
-    "prepTime": "10 min",
-    "cookTime": "30 min",
-    "servings": 4,
+    "source": "https://www.recipetineats.com/slow-cooker-marinara-sauce/",
+    "prepTime": "5 min",
+    "cookTime": "360 min",
+    "servings": 6,
     "ingredients": [
-      "1 cup uncooked farro (about 2 cups cooked)",
-      "Extra-virgin olive oil (for drizzling)",
-      "1  bunch asparagus (tender parts)",
-      "1  lemon (halved)",
-      "½ cup frozen edamame (thawed)",
-      "2 tablespoons crumbled ricotta salata or feta (optional)",
-      "2 teaspoons capers",
-      "2  radishes (sliced raw or quick pickled*)",
-      "handful of pea shoots or micro greens (chopped)",
-      "¼ cup chopped pistachios",
-      "2 tablespoons Extra-virgin olive oil",
-      "1 tablespoon white wine vinegar",
-      "1 teaspoon Dijon mustard",
-      "1 teaspoon fresh thyme leaves",
-      "¼ teaspoon pure maple syrup",
-      "¼ teaspoon sea salt",
-      "freshly ground black pepper",
-      "2 tablespoons water"
+      "2 cans ((800g/28oz each can) crushed tomatoes (see notes))",
+      "1 can (170 g / 6 oz) tomato paste",
+      "1 medium brown onion ((or white or yellow), diced)",
+      "2 garlic cloves (, minced)",
+      "2 bay leaves ((dried or fresh))",
+      "1 tbsp brown sugar ((or honey))",
+      "1 tbsp dried basil",
+      "2 tsp dried oregano",
+      "2 tbsp olive oil",
+      "1 tbsp balsamic vinegar",
+      "1 1/2 tsp salt",
+      "1/2 tsp black pepper"
     ],
     "instructions": [
-      "Bring a medium pot of water to a boil and cook the farro and until tender but not mushy, 15 to 25 minutes, depending on the farro. (They vary, so check the packaging for a more specific time range). Drain and spread on a plate to dry and drizzle with a tiny bit of olive oil to keep it from sticking. Chill until ready to use. The farro can be made ahead.",
-      "Make the dressing: In a small bowl, whisk together the olive oil, white wine vinegar, mustard, thyme leaves, maple syrup, salt, several grinds of pepper, and the water. Set aside.",
-      "Prep all salad ingredients before grilling the asparagus. Toss the farro with half of the dressing and a pinch of salt and set aside.",
-      "Preheat the grill to medium. Drizzle the asparagus and lemon halves lightly with olive oil, salt, and pepper. Grill for 6 to 8 minutes, or until charred but still bright green, flipping or rolling once. Grill the lemons cut-side down without flipping.",
-      "Remove the asparagus and lemons from the grill. Assemble the salad with the dressed farro, the asparagus, edamame, cheese, capers, radishes, pea shoots, and pistachios. Drizzle with more dressing, as desired, and squeeze the grilled lemon over the salad. Season with more salt and pepper, as desired."
+      "Combine all ingredients in a slow cooker. Set for 6 to 8 hours on low.",
+      "Optional step: Remove bay leaves, then use a handheld blender to puree until smooth (or to your liking).",
+      "Cool before refrigerating or freezing.",
+      "Bring a large pot of salted water to boil and add pasta.",
+      "Heat olive oil in a pan, add garlic and diced onion, cook until translucent then add 2 cups of Marinara Sauce per 500g/1lb of dried pasta.",
+      "Bring sauce to rapid simmer, then add pasta (cooked to just before al dente).",
+      "Add 1/4 cup of pasta water and cook for 1 to 2 minutes until pasta is al dente and the sauce has thickened and coats the pasta.",
+      "Serves 4 hungry people or 6 normal servings."
     ],
-    "dateAdded": "2027-01-01"
+    "dateAdded": "2027-01-02"
   },
-  "imageUrl": "https://cdn.loveandlemons.com/wp-content/uploads/2018/05/IMG_12198-close-500x500.jpg",
-  "sourceSite": "loveandlemons.com",
-  "fetchedAt": "2027-01-01",
+  "imageUrl": "https://www.recipetineats.com/tachyon/2014/08/Slow-Cooker-Marinara-Sauce-31-1.jpg",
+  "sourceSite": "recipetineats.com",
+  "fetchedAt": "2027-01-02",
   "added": false
 }
